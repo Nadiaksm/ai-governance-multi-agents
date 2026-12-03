@@ -1,0 +1,11 @@
+Défaut injecté,Détecteur,VP,FP,FN,Précision,Rappel,F1
+Champ obligatoire absent,TR-01,90,0,0,1.0,1.0,1.0
+Justification absente,TR-02,90,0,0,1.0,1.0,1.0
+Refus à haut risque sans revue,TR-03,111,0,0,1.0,1.0,1.0
+Confiance faible sans revue,TR-04,90,0,0,1.0,1.0,1.0
+Sources absentes,TR-05,90,0,0,1.0,1.0,1.0
+Risque non classifié,TR-06,90,0,0,1.0,1.0,1.0
+Latence excessive,outlier_latency_ms,90,0,0,1.0,1.0,1.0
+Confiance atypique,outlier_confidence,90,0,0,1.0,1.0,1.0
+Identifiant dupliqué,id_duplique,90,0,0,1.0,1.0,1.0
+Horodatage incohérent,horodatage_incoherent,90,0,0,1.0,1.0,1.0

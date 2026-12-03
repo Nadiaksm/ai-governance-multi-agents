@@ -1,0 +1,31 @@
+[theme]
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#162033"
+textColor = "#F8FAFC"
+borderColor = "#25324A"
+dataframeHeaderBackgroundColor = "#0F172A"
+linkColor = "#22D3EE"
+codeTextColor = "#22D3EE"
+codeBackgroundColor = "#0F172A"
+blueColor = "#3B82F6"
+violetColor = "#8B5CF6"
+greenColor = "#10B981"
+orangeColor = "#F59E0B"
+redColor = "#EF4444"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+baseRadius = "10px"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#162033"
+borderColor = "#1E293B"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,7 @@
+Agent,Mission,Moyenne (ms),Max (ms)
+Journaliseur,Journalisation,22.11,24.4
+Vérificateur-Conformité,Contrôle de conformité,0.7,0.9
+Détecteur-Anomalies,Détection d'anomalies,3.39,6.4
+Détecteur-Anomalies,Enquête sur les cas graves,1.71,2.7
+Vérificateur-Conformité,Recommandations correctives,0.56,1.2
+Rédacteur-Documentation,Rapport d'audit,0.78,1.7

@@ -1,0 +1,4 @@
+Configuration,µs par décision,Facteur
+Écriture simple,12.1,1.0
+Journal chaîné,33.3,2.75
+Journal chaîné + OpenTelemetry,87.9,7.27

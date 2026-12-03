@@ -1,0 +1,4 @@
+Décisions,Exécutions saines,Fausses alertes,Taux de faux positifs,Rappel (dérive de 40 décisions)
+50,100,1,0.01,n/a
+200,100,1,0.01,0.833
+1000,100,1,0.01,0.9

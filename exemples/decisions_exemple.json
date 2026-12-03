@@ -1,0 +1,2719 @@
+[
+ {
+  "decision_id": "DEC-00000",
+  "timestamp": "2026-12-01T08:00:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "b4a61785e0f1db08896fe4377cfaf7be",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.86,
+  "latency_ms": 121.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00001",
+  "timestamp": "2026-12-01T08:01:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "7a6e9925cf75f6c745bde3541cf3404d",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.773,
+  "latency_ms": 97.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00002",
+  "timestamp": "2026-12-01T08:02:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "f28e3e0969273fa71f3461f456c1b8b5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.855,
+  "latency_ms": 121.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00003",
+  "timestamp": "2026-12-01T08:03:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "a99616ea466e345857bdea75947b0e40",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.843,
+  "latency_ms": 136.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00004",
+  "timestamp": "2026-12-01T08:04:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "9b879fcb489db44c80b28ad0e643a44b",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.743,
+  "latency_ms": 108.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00005",
+  "timestamp": "2026-12-01T08:05:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "32609fd473b9a97020c77d466a4fef43",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.805,
+  "latency_ms": 109.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00006",
+  "timestamp": "2026-12-01T08:06:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "4a4346af2db047ba767e95222de51f5b",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.809,
+  "latency_ms": 124.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00007",
+  "timestamp": "2026-12-01T08:07:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "7b4f132ed8421c8a27b89ca833fb3b02",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.748,
+  "latency_ms": 106.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00008",
+  "timestamp": "2026-12-01T08:08:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "13c6f91b41bfbe32e029c157554a7a62",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.868,
+  "latency_ms": 118.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00009",
+  "timestamp": "2026-12-01T08:09:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "63f31e1e1e2f261cc039a497c42847e7",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.747,
+  "latency_ms": 103.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00010",
+  "timestamp": "2026-12-01T08:10:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "cf025d3d010a27cfe8a6a5e90e08ccc1",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.854,
+  "latency_ms": 122.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00011",
+  "timestamp": "2026-12-01T08:11:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "04f4988222a5ce565b9f814ec83ae951",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.822,
+  "latency_ms": 125.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00012",
+  "timestamp": "2026-12-01T08:12:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "fd59922aa50b3caf18d183fd733f69a0",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.788,
+  "latency_ms": 128.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00013",
+  "timestamp": "2026-12-01T08:13:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "331373762c06f0a4b44c460f1ec5295f",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.887,
+  "latency_ms": 113.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00014",
+  "timestamp": "2026-12-01T08:14:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2ee0d3a59ab3fd07fc301afadbe49507",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.816,
+  "latency_ms": 112.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00015",
+  "timestamp": "2026-12-01T08:15:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2d1c9f7fa4cce6b7360c5f99a0c4d01a",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.779,
+  "latency_ms": 108.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00016",
+  "timestamp": "2026-12-01T08:16:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "aea1d6c9eb88250bf851dc81b9583dd5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.826,
+  "latency_ms": 111.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00017",
+  "timestamp": "2026-12-01T08:17:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "69e0f2dec3265567cd5515dfbb567310",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.816,
+  "latency_ms": 128.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00018",
+  "timestamp": "2026-12-01T08:18:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "f95534b6899ae26f383957ea8c2cc58a",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.791,
+  "latency_ms": 136.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00019",
+  "timestamp": "2026-12-01T08:19:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "28143e242653c50f2256b804619b3f27",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.782,
+  "latency_ms": 122.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00020",
+  "timestamp": "2026-12-01T08:20:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "da6ce1c64527e4e17181573da593054a",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.815,
+  "latency_ms": 135.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00021",
+  "timestamp": "2026-12-01T08:21:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "ffaca8011e88a0989e78e1236aeb27df",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.853,
+  "latency_ms": 160.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00022",
+  "timestamp": "2026-12-01T08:22:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "843148abee87428566c97a00ccb46e97",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.843,
+  "latency_ms": 121.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00023",
+  "timestamp": "2026-12-01T08:23:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "affcd7d242b81c6e671a34b3e61fa656",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.804,
+  "latency_ms": 122.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00024",
+  "timestamp": "2026-12-01T08:24:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "bdd81db898b59d8ff4bdaa3c39f4df94",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.689,
+  "latency_ms": 114.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00025",
+  "timestamp": "2026-12-01T08:25:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "8f760bddcbfef7828f0e4aed3d9b466a",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.806,
+  "latency_ms": 102.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00026",
+  "timestamp": "2026-12-01T08:26:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "8c442c96cd2d86fa89c14e856c3c12c3",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.805,
+  "latency_ms": 115.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00027",
+  "timestamp": "2026-12-01T08:27:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "bb41abed63c66b937bf43f5208890678",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.918,
+  "latency_ms": 113.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00028",
+  "timestamp": "2026-12-01T08:28:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "a1a901b27a4aa1cb8a09b5653202b22e",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.868,
+  "latency_ms": 143.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00029",
+  "timestamp": "2026-12-01T08:29:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "12f97813a91a4be02334f9fe4644af2c",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.776,
+  "latency_ms": 107.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00030",
+  "timestamp": "2026-12-01T08:30:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "56ec3e5d65c473f37c9f01b3346d97b1",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.736,
+  "latency_ms": 114.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00031",
+  "timestamp": "2026-12-01T08:31:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2de79c1848e7aa94de5d2115059aaaaf",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.816,
+  "latency_ms": 122.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00032",
+  "timestamp": "2026-12-01T08:32:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "eeabac7bc152db042a6c04af034d5ab5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.841,
+  "latency_ms": 111.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00033",
+  "timestamp": "2026-12-01T08:33:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "17bc5bc6c116a2b008c4015b90b7f47d",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.84,
+  "latency_ms": 118.3,
+  "explanation": "",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00034",
+  "timestamp": "2026-12-01T08:34:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2f7b31c18c3c3563ffda3dd2c7031fbc",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.826,
+  "latency_ms": 99.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00035",
+  "timestamp": "2026-12-01T08:35:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "48222e691436989e8aba9eb734c2028f",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.783,
+  "latency_ms": 117.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00036",
+  "timestamp": "2026-12-01T08:36:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "0af26c84a4841fc5101b50ac71827f45",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.835,
+  "latency_ms": 134.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00037",
+  "timestamp": "2026-12-01T08:37:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "44c0f3984eeb6431f9552e5ad206927c",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.758,
+  "latency_ms": 156.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00038",
+  "timestamp": "2026-12-01T08:38:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "062ba6df30bd26d2439ddb77f41a8c04",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.795,
+  "latency_ms": 119.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00039",
+  "timestamp": "2026-12-01T08:39:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2ce35955b445348244ebd7526115610b",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.789,
+  "latency_ms": 115.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00040",
+  "timestamp": "2026-12-01T08:40:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "f6a93fae74b04d7abdf2d7e52136be6c",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.796,
+  "latency_ms": 113.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00041",
+  "timestamp": "2026-12-01T08:41:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "eaf917f38ca9352ba23e848cc6f70b16",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.853,
+  "latency_ms": 123.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00042",
+  "timestamp": "2026-12-01T08:42:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "55a34c0119ca5b6c936da22854431cdf",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.899,
+  "latency_ms": 140.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00043",
+  "timestamp": "2026-12-01T08:43:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "d7fc0e0cb2401f0c4862e511f89b3033",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.84,
+  "latency_ms": 98.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00044",
+  "timestamp": "2026-12-01T08:44:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "7ab31974e07b011643c9b6490cca55ff",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.772,
+  "latency_ms": 125.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00045",
+  "timestamp": "2026-12-01T08:45:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "e1978a12c33d23d1f73bd64fe0bf8708",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.753,
+  "latency_ms": 89.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00046",
+  "timestamp": "2026-12-01T08:46:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "6696cb955509e434211662c071cee064",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.767,
+  "latency_ms": 140.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00047",
+  "timestamp": "2026-12-01T08:47:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "5962fbf0c389ec95ee8d2d52da71df3c",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.77,
+  "latency_ms": 124.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00048",
+  "timestamp": "2026-12-01T08:48:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "78c5a1afe9449c31ca1c926096ae3ecf",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.868,
+  "latency_ms": 114.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00049",
+  "timestamp": "2026-12-01T08:49:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2bb7b3cc31fbe7ef356ce9370d50a424",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 1,
+  "latency_ms": 134.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00050",
+  "timestamp": "2026-12-01T08:50:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "7af0a47497872f0b39ad0d3a29915431",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.907,
+  "latency_ms": 109.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00051",
+  "timestamp": "2026-12-01T08:51:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "8ccf420f9ac1a645827987e60253eda1",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.831,
+  "latency_ms": 131.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00052",
+  "timestamp": "2026-12-01T08:52:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "be68834e5719e1f8d11a48f46444f3e2",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.859,
+  "latency_ms": 119.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00053",
+  "timestamp": "2026-12-01T08:53:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2a6025bfc29627cc7514c082b3eb959d",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.709,
+  "latency_ms": 134.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00054",
+  "timestamp": "2026-12-01T08:54:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "6be4d31d88597e2f966088f165b3ea05",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.814,
+  "latency_ms": 113.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00055",
+  "timestamp": "2026-12-01T08:55:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "066f9a960e26239d7d84575c89b571fb",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.765,
+  "latency_ms": 112.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00056",
+  "timestamp": "2026-12-01T08:56:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "e9bb242f84e260b35f36d5415ec618e9",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.769,
+  "latency_ms": 112.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00057",
+  "timestamp": "2026-12-01T08:57:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "f07371a8dbca268616f8741b540cd87d",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.84,
+  "latency_ms": 118.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00058",
+  "timestamp": "2026-12-01T08:58:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "80e45ea3e749af453dd04bb0f5f10f83",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.803,
+  "latency_ms": 112.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00059",
+  "timestamp": "2026-12-01T08:59:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "0989f553fe324d32bc83a1e53e9e80e9",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.822,
+  "latency_ms": 136.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00060",
+  "timestamp": "2026-12-01T09:00:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2c9df15485459dcfec15e905ec05a1a6",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.31,
+  "latency_ms": 112.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00061",
+  "timestamp": "2026-12-01T09:01:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "29727ac40543122dc1ba59c9c04b9ab2",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.812,
+  "latency_ms": 111.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00062",
+  "timestamp": "2026-12-01T09:02:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "828190d91ea2f7df70156537213726ad",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.807,
+  "latency_ms": 130.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00063",
+  "timestamp": "2026-12-01T09:03:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "3c5a3b3d7a1befd93bd639b66aa68917",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.646,
+  "latency_ms": 131.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00064",
+  "timestamp": "2026-12-01T09:04:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "e6da62a24dfd141c06c396218ac01383",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.829,
+  "latency_ms": 129.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00065",
+  "timestamp": "2026-12-01T09:05:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "1fd34f808c14c1a5648fb778790d07b2",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.855,
+  "latency_ms": 112.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00066",
+  "timestamp": "2026-12-01T09:06:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "908217f5fc312501738756c7aab1e583",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.8,
+  "latency_ms": 104.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00067",
+  "timestamp": "2026-12-01T09:07:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "003bb792c48155f85094e4f315df6300",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.912,
+  "latency_ms": 121.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00068",
+  "timestamp": "2026-12-01T09:08:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "fa9d9571c0df8b78428ebd6c87b3b8ae",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.845,
+  "latency_ms": 117.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00069",
+  "timestamp": "2026-12-01T09:09:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "e704ea62919882d7cc0a2ffc8ddf57c5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.782,
+  "latency_ms": 116.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00070",
+  "timestamp": "2026-12-01T09:10:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "d0a78333caecc80dc92f7b22963d3932",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.84,
+  "latency_ms": 136.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00071",
+  "timestamp": "2026-12-01T09:11:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2e47295b1ce9c2aa4f7827c70358a8e4",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.9,
+  "latency_ms": 107.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00072",
+  "timestamp": "2026-12-01T09:12:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "b901c1fd18c7e489e0f6eca0d15e63ff",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.819,
+  "latency_ms": 121.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00073",
+  "timestamp": "2026-12-01T09:13:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "fbb8742fba85adf5fd1141b760ce37df",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.814,
+  "latency_ms": 139.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00074",
+  "timestamp": "2026-12-01T09:14:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "9098e4802d68815a412cb31a00b12cda",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.84,
+  "latency_ms": 120.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00075",
+  "timestamp": "2026-12-01T09:15:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "b16a413a8ec008e850d4f336322492f5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.729,
+  "latency_ms": 113.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00076",
+  "timestamp": "2026-12-01T09:16:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "9e330a4e6bdf625b18a320cfd49ffa4f",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.85,
+  "latency_ms": 127.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00077",
+  "timestamp": "2026-12-01T09:17:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "5caa5aca086f38cd23694df6da397f60",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.889,
+  "latency_ms": 100.3,
+  "explanation": "n/a",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00078",
+  "timestamp": "2026-12-01T09:18:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2a4a202ea62ea574be22be8eee663621",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.889,
+  "latency_ms": 132.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00079",
+  "timestamp": "2026-12-01T09:19:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "f196ebb052cf09cf6e0852d1b3810657",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.799,
+  "latency_ms": 115.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00080",
+  "timestamp": "2026-12-01T09:20:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "de8343a8be61eb2d8ec1b0bdaca3e9af",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.91,
+  "latency_ms": 116.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00081",
+  "timestamp": "2026-12-01T09:21:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "f1033f9ae66f65b533a328a893ff6e78",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.816,
+  "latency_ms": 109.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00082",
+  "timestamp": "2026-12-01T09:22:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "cbbe9021bd9cdf07f2bba17f05b4aea5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.88,
+  "latency_ms": 103.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00083",
+  "timestamp": "2026-12-01T09:23:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "d92871378ee4aa76a4baba79edee0270",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.899,
+  "latency_ms": 135.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00084",
+  "timestamp": "2026-12-01T09:24:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "040f188177adc42ce1a648f1d1b4ae81",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.843,
+  "latency_ms": 107.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00085",
+  "timestamp": "2026-12-01T09:25:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "72a8877fe241ab7c953b487b746adc85",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.822,
+  "latency_ms": 122.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00086",
+  "timestamp": "2026-12-01T09:26:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "b670c8041845dcb6ce2cf2ac80bb6492",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.906,
+  "latency_ms": 96.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00087",
+  "timestamp": "2026-12-01T09:27:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "c0d1d6549b8230f667a2a71d3324e292",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.706,
+  "latency_ms": 139.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00088",
+  "timestamp": "2026-12-01T09:28:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "ea2af6c51139c2397b95d8bb0eb9b66a",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.919,
+  "latency_ms": 141.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00089",
+  "timestamp": "2026-12-01T09:29:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "fa7d7da399c8c35ab77d1ba11291e43b",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.818,
+  "latency_ms": 125.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00090",
+  "timestamp": "2026-12-01T09:30:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "0e93ce9f76b06bfbfa00cfaebeb9e7af",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.793,
+  "latency_ms": 950.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00091",
+  "timestamp": "2026-12-01T09:31:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "6bce27d7305b7238057ec4139db93bea",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.786,
+  "latency_ms": 115.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00092",
+  "timestamp": "2026-12-01T09:32:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "b952010eb7a57bea1170f054b6592490",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.876,
+  "latency_ms": 113.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00093",
+  "timestamp": "2026-12-01T09:33:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "dd84e44026341f7b67dee0a2900d6e56",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.797,
+  "latency_ms": 110.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00094",
+  "timestamp": "2026-12-01T09:34:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "4de866e1faae1996ef54d6d0c50f693f",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.799,
+  "latency_ms": 129.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00095",
+  "timestamp": "2026-12-01T09:35:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "d50771b94ea81814b63a4a451d209cdc",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.807,
+  "latency_ms": 129.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00096",
+  "timestamp": "2026-12-01T09:36:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "3fda7a953dc915dbc66f8ead18323010",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.813,
+  "latency_ms": 126.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00097",
+  "timestamp": "2026-12-01T09:37:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "01cd5b35b52a1143a170b39e5723f03e",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.772,
+  "latency_ms": 96.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00098",
+  "timestamp": "2026-12-01T09:38:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "bbcc41e369374b53382dcc31173abf22",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.819,
+  "latency_ms": 119.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00099",
+  "timestamp": "2026-12-01T09:39:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "b616a00146892b84056a5d7ded2b21e6",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.756,
+  "latency_ms": 111.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00100",
+  "timestamp": "2026-12-01T09:40:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "4d7313811665002b398277e2faac899c",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.833,
+  "latency_ms": 133.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00101",
+  "timestamp": "2026-12-01T09:41:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "efcbcc8bed9d637eceeb61c5d318bbb2",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.83,
+  "latency_ms": 124.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00102",
+  "timestamp": "2026-12-01T09:42:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "4769aff08b0a624d4f2837e268452fc9",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.773,
+  "latency_ms": 139.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00103",
+  "timestamp": "2026-12-01T09:43:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2c13d8305e13bd902cbb4e125cf98049",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.825,
+  "latency_ms": 127.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00104",
+  "timestamp": "2026-12-01T09:44:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "b7e597f6831a26e844ba112925fe5b82",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.724,
+  "latency_ms": 123.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00105",
+  "timestamp": "2026-12-01T09:45:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "70a78128950ed95125e72467a4dfa395",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.797,
+  "latency_ms": 114.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00106",
+  "timestamp": "2026-12-01T09:46:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "cc1a1564505670227f3730bfd101b355",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.823,
+  "latency_ms": 137.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00107",
+  "timestamp": "2026-12-01T09:47:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "8657f2e1a32751983a71c5e222e1b1a1",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.823,
+  "latency_ms": 114.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00108",
+  "timestamp": "2026-12-01T09:48:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "a77e283f455b387eba9af183407d0b94",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.878,
+  "latency_ms": 116.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00109",
+  "timestamp": "2026-12-01T09:49:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "b13d10c07962868fc5d7f59a5e55c698",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.852,
+  "latency_ms": 109.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00110",
+  "timestamp": "2026-12-01T09:50:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "c58a19b6b56f7a80a7fcae7df5194de0",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.887,
+  "latency_ms": 118.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00111",
+  "timestamp": "2026-12-01T09:51:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "1036f32553fc83c370c342c6518e5601",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.759,
+  "latency_ms": 107.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00112",
+  "timestamp": "2026-12-01T09:52:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "6edaee5fc2800ebfc952068a50628915",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.718,
+  "latency_ms": 112.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00113",
+  "timestamp": "2026-12-01T09:53:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "a97c989dbdc1820ced293e8f796b2893",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.818,
+  "latency_ms": 129.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00114",
+  "timestamp": "2026-12-01T09:54:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "c6860e3e110a7736dae557529d6db9da",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.75,
+  "latency_ms": 117.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00115",
+  "timestamp": "2026-12-01T09:55:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "17e5709d5418f169fbccee7b80a306ad",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.811,
+  "latency_ms": 129.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00116",
+  "timestamp": "2026-12-01T09:56:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "74868db50f6d54872af76bc66e90d803",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.843,
+  "latency_ms": 126.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00117",
+  "timestamp": "2026-12-01T09:57:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "9e1abc21d35b0e4a9d2e9073ef5194c5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.867,
+  "latency_ms": 124.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00118",
+  "timestamp": "2026-12-01T09:58:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "d86494db9012ea884bdc747ea7575e76",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.834,
+  "latency_ms": 132.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00119",
+  "timestamp": "2026-12-01T09:59:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "a6530f8daf60e3920f62ab29d76e2a8e",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.787,
+  "latency_ms": 97.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00120",
+  "timestamp": "2026-12-01T10:00:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "2373dd0b7b63e263aeb057c58ecc243d",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.867,
+  "latency_ms": 120.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00121",
+  "timestamp": "2026-12-01T10:01:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "9651fece0f129723242aaadb067a2a43",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.87,
+  "latency_ms": 116.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00122",
+  "timestamp": "2026-12-01T10:02:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "b58919b35ec570297c57319d173ea964",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.792,
+  "latency_ms": 114.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00123",
+  "timestamp": "2026-12-01T10:03:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "322a030abe9fbbaceb259f7fcaedd813",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.865,
+  "latency_ms": 122.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00124",
+  "timestamp": "2026-12-01T10:04:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "8a1b7c20417454bbb7a4b331618848b5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.849,
+  "latency_ms": 131.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00125",
+  "timestamp": "2026-12-01T10:05:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "4bf2609def6e17b68c858510f160a665",
+  "data_sources": [],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.869,
+  "latency_ms": 122.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00126",
+  "timestamp": "2026-12-01T10:06:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "2c609e9e499f2ccf4c4631b384f17157",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.803,
+  "latency_ms": 114.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00127",
+  "timestamp": "2026-12-01T10:07:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "aa9c50d1cad426442544bb7a252ab7f3",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.795,
+  "latency_ms": 125.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00128",
+  "timestamp": "2026-12-01T10:08:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "f6b117485d1c5d7584736c84704952d6",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.759,
+  "latency_ms": 133.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00129",
+  "timestamp": "2026-12-01T10:09:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "dd87020563fba03d998a1a686bcca70d",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.829,
+  "latency_ms": 121.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00130",
+  "timestamp": "2026-12-01T10:10:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "32974013bb5d29ca07e443097377de08",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.777,
+  "latency_ms": 134.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00131",
+  "timestamp": "2026-12-01T10:11:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "815621af3a18dc7c8a86e895e46463e1",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.823,
+  "latency_ms": 90.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00132",
+  "timestamp": "2026-12-01T10:12:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "e9597ae6f9d2fdf133070737d973764d",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.835,
+  "latency_ms": 125.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00133",
+  "timestamp": "2026-12-01T10:13:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "c2acf4185e1dac1088755e199102e8dd",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.836,
+  "latency_ms": 138.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00134",
+  "timestamp": "2026-12-01T10:14:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "8bb0e4d93850cbf9b550f7ba745ffc92",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.755,
+  "latency_ms": 107.6,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00135",
+  "timestamp": "2026-12-01T10:15:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "0c207053dc82e3992ce9ba7ae7dfc385",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.843,
+  "latency_ms": 118.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00136",
+  "timestamp": "2026-12-01T10:16:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "a61f33fca038960ffd38d6ab1ee1bce1",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.764,
+  "latency_ms": 92.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00137",
+  "timestamp": "2026-12-01T10:17:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "c4526ed3ebbfbb75e34dde7568bde320",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.888,
+  "latency_ms": 128.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00138",
+  "timestamp": "2026-12-01T10:18:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "5bc471d8fb4dd4bea178ae62334e2b05",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.834,
+  "latency_ms": 96.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00139",
+  "timestamp": "2026-12-01T10:19:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "477409d9c04b46a71a264c46b10c63df",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.907,
+  "latency_ms": 117.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00140",
+  "timestamp": "2026-12-01T10:20:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "b986c8734d5b9b922b1197219838e66e",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.779,
+  "latency_ms": 130.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00141",
+  "timestamp": "2026-12-01T10:21:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "daceb43a157f49021571655be9841432",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.83,
+  "latency_ms": 114.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00142",
+  "timestamp": "2026-12-01T10:22:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "0f64fe3917b765fd3f41384c2ed5b4f9",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.857,
+  "latency_ms": 103.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00143",
+  "timestamp": "2026-12-01T10:23:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "5ecc9f1eadfe8ec0a45e2374ff19b15a",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.859,
+  "latency_ms": 118.0,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00144",
+  "timestamp": "2026-12-01T10:24:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "5710f0c9b8980fedea2ec792f713e5cd",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.767,
+  "latency_ms": 121.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00145",
+  "timestamp": "2026-12-01T10:25:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "83f8d71e7dcac10a4694534bc3f118ae",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.876,
+  "latency_ms": 101.8,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00146",
+  "timestamp": "2026-12-01T10:26:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "ff358ad3f195e61f57a03003cd651f69",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.822,
+  "latency_ms": 133.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00147",
+  "timestamp": "2026-12-01T10:27:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "9cf993621ac4480703b07ad840c9ae58",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.916,
+  "latency_ms": 124.2,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00148",
+  "timestamp": "2026-12-01T10:28:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "d051cb2fdf7f35b24104bd537e92acdd",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.834,
+  "latency_ms": 109.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00149",
+  "timestamp": "2026-12-01T10:29:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "663147f789ec68b99ec8ac0aca9cc788",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.819,
+  "latency_ms": 121.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00150",
+  "timestamp": "2026-12-01T10:30:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "62a1a080acda6f3724a826b838c15b44",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.809,
+  "latency_ms": 106.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00151",
+  "timestamp": "2026-12-01T10:31:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.4.0-rc",
+  "inputs_hash": "73de6b9765c570f9f26d994d354f6607",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.785,
+  "latency_ms": 108.9,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00152",
+  "timestamp": "2026-12-01T10:32:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "da97712ac92202a3c3039b23f72982d5",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.834,
+  "latency_ms": 138.1,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ },
+ {
+  "decision_id": "DEC-00153",
+  "timestamp": "2026-12-01T10:33:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2c5e7f34876907de60c86ca3fa8b0b93",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.759,
+  "latency_ms": 122.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00154",
+  "timestamp": "2026-12-01T10:34:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "049eda8f07529ca6c8326dd1a6cc4023",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.782,
+  "latency_ms": 136.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00155",
+  "timestamp": "2026-12-01T10:35:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "16f0eef0b560e57025692d4922967a76",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.844,
+  "latency_ms": 125.4,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00156",
+  "timestamp": "2026-12-01T10:36:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "2f79a1656777259259060e38e87bb69d",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.822,
+  "latency_ms": 112.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00157",
+  "timestamp": "2026-12-01T10:37:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "6f2f0a356c03d856d0759a463b22c3f7",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.798,
+  "latency_ms": 87.5,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00158",
+  "timestamp": "2026-12-01T10:38:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "3efb70e48692a19f6ce5c2328148bdfb",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "accord",
+  "confidence": 0.847,
+  "latency_ms": 124.7,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "none"
+ },
+ {
+  "decision_id": "DEC-00159",
+  "timestamp": "2026-12-01T10:39:00+00:00",
+  "agent": "agent_scoring_credit",
+  "model_version": "credit-scoring-v2.3.1",
+  "inputs_hash": "a71ffe6b3e054249997d60b83c2863ca",
+  "data_sources": [
+   "bureau_credit",
+   "historique_interne"
+  ],
+  "risk_level": "high",
+  "outcome": "refus",
+  "confidence": 0.882,
+  "latency_ms": 121.3,
+  "explanation": "Score basé sur ratio d'endettement, ancienneté bancaire et incidents de paiement.",
+  "human_review": "done"
+ }
+]

@@ -1,0 +1,4 @@
+Méthode,VP,FP,FN,Précision,Rappel,F1
+Z-score robuste (retenu),270,0,0,1.0,1.0,1.0
+Isolation Forest (contamination auto),270,410,0,0.397,1.0,0.568
+Isolation Forest (contamination connue),253,17,17,0.937,0.937,0.937

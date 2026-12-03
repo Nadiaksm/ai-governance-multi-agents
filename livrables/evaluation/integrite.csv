@@ -1,0 +1,5 @@
+Attaque,Essais,Alertes,Taux
+aucune,30,0,0.0
+modification,30,30,1.0
+suppression_fin,30,30,1.0
+suppression_milieu,30,30,1.0

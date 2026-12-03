@@ -1,0 +1,16 @@
+# environnements virtuels
+venv/
+.venv/
+
+# fichiers Python générés
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# sorties d'audit
+out/
+data/
+
+# secrets
+.env
+.streamlit/secrets.toml
